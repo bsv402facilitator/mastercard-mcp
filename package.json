@@ -1,0 +1,37 @@
+{
+  "name": "mastercard-tokenization-mcp",
+  "version": "1.0.0",
+  "description": "MCP Server for Mastercard Manual PAN Entry Tokenization (MDES)",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/index.js",
+    "prepare": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "mastercard",
+    "tokenization",
+    "mdes",
+    "payments"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@bsv/sdk": "^1.9.11",
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "axios": "^1.13.2",
+    "crypto-js": "^4.2.0",
+    "dotenv": "^17.2.3",
+    "mastercard-client-encryption": "^1.8.0",
+    "oauth-1.0a": "^2.2.6",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/crypto-js": "^4.2.2",
+    "@types/node": "^22.10.2",
+    "typescript": "^5.7.2"
+  }
+}
